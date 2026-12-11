@@ -1,0 +1,30 @@
+{
+  "title": "PFL TP1: Road Map Graphs in Haskell",
+  "tagline": "A Haskell library of road-network graph functions: all shortest paths with Dijkstra and an exact TSP solver with Held-Karp dynamic programming.",
+  "year": 2024,
+  "context": "University course (FEUP – Functional and Logic Programming, L.EIC, 2024/25)",
+  "team": [
+    { "name": "Alexandre Costa", "role": "Basic road map functions, shortestPath (Dijkstra with all shortest paths, custom min-heap)" },
+    { "name": "Sofia Gonçalves", "role": "rome, isStronglyConnected, travelSales (Held-Karp TSP)" }
+  ],
+  "myRole": "Wrote cities, areAdjacent, distance, adjacent and pathDistance, and shortestPath: a Dijkstra variant that keeps every tied predecessor to return all shortest paths, built on a min-heap I implemented over an immutable array.",
+  "tags": ["algorithms", "graphs", "functional-programming", "haskell", "university"],
+  "tech": ["Haskell", "GHC", "Data.Array", "Data.Bits"],
+  "highlights": [
+    "Dijkstra that keeps a list of predecessors per city, so ties survive and every shortest path is rebuilt by backtracking: O((V + E) log V)",
+    "Purely functional min-heap on Data.Array with insert, bubble-up, extract-min and bubble-down",
+    "Exact TSP with Held-Karp dynamic programming: bitmask subsets index a (city, subset) table, O(n² · 2ⁿ)"
+  ],
+  "media": {
+    "hero": "media/hero.png",
+    "thumbnail": "media/thumbnail.png",
+    "screenshots": [],
+    "clips": []
+  },
+  "links": {
+    "repo": "https://github.com/alexandre2004costa/PFL-project",
+    "video": "",
+    "demo": "",
+    "report": "https://github.com/alexandre2004costa/PFL-project/blob/master/docs/report.pdf"
+  }
+}
